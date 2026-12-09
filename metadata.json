@@ -1,0 +1,6 @@
+{
+  "name": "Mekong Grain — Vietnam Rice Export",
+  "description": "B2B Vietnamese rice export portal featuring ST25, Jasmine 85, Japonica, and white rice specifications, ISO 22000 milling capabilities, OEM packaging, and sample/RFQ requests.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,310 @@
+<!DOCTYPE html><html lang="vi" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đóng gói &amp; Gia công OEM — Mekong Grain (Mobile)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="ba37d8d5b5acb70e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'pure-white': '#FEFEFE',
+        'deep-paddy-green': '#1B4332',
+        'golden-harvest': '#FFC24F',
+        'soft-mist-gray': '#F4F6F5',
+        'primary': '#1B4332',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#C1ECD4',
+        'on-primary-container': '#002114',
+        'primary-hover': '#0E3727',
+        'accent': '#FFC24F',
+        'on-accent': '#271900',
+        'accent-container': '#FFEED8',
+        'on-accent-container': '#271900',
+        'surface': '#FEFEFE',
+        'surface-container-low': '#FBFDFC',
+        'surface-container': '#F4F6F5',
+        'surface-container-high': '#EBF3EC',
+        'on-surface': '#161D19',
+        'on-surface-variant': '#414844',
+        'outline': '#717973',
+        'outline-variant': '#DDE4DE',
+        'hero-scrim': '#002114',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '64px',
+        'page-margin': '32px',
+      },
+      fontFamily: {
+        'display': ['"Manrope"', 'sans-serif'],
+        'headline': ['"Manrope"', 'sans-serif'],
+        'body': ['"Inter"', 'sans-serif'],
+        'label': ['"Inter"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-1.2px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.6px', fontWeight: '700' }],
+        'display-md': ['44px', { lineHeight: '52px', letterSpacing: '-0.8px', fontWeight: '700' }],
+        'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.4px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '40px', letterSpacing: '-0.4px', fontWeight: '600' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '-0.2px', fontWeight: '600' }],
+        'headline-sm': ['20px', { lineHeight: '28px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.4px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-accent selection:text-on-accent">
+  <div class="min-h-screen flex flex-col bg-surface">
+
+    <!-- Mobile Top Editorial Navigation (Shell Parity) -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-variant">
+      <div class="px-gutter-md h-16 flex items-center justify-between gap-2">
+        <a href="../mekong-grain-home-mobile/MekongGrainHomeMobile.html" class="flex items-center gap-2.5 shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary rounded-sm">
+          <span class="inline-flex h-9 w-9 items-center justify-center rounded-DEFAULT bg-primary text-accent">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">grass</span>
+          </span>
+          <div class="flex flex-col">
+            <span class="font-headline text-label-lg text-on-surface tracking-tight font-bold">MEKONG GRAIN</span>
+            <span class="font-label text-label-sm text-on-surface-variant" data-design-text-token="label-sm">Vietnam Rice Export</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-2 shrink-0">
+          <div role="group" aria-label="Chọn ngôn ngữ" class="inline-flex items-center rounded-full bg-surface-container p-0.5 border border-outline-variant">
+            <button type="button" aria-pressed="true" class="rounded-full bg-surface px-2.5 py-1 font-label text-label-sm text-on-surface shadow-sm">
+              <span data-design-text-token="label-sm">VI</span>
+            </button>
+            <button type="button" aria-pressed="false" class="rounded-full px-2.5 py-1 font-label text-label-sm text-on-surface-variant hover:text-on-surface">
+              <span data-design-text-token="label-sm">EN</span>
+            </button>
+          </div>
+
+          <button type="button" id="mobile-menu-btn" onclick="toggleMobileMenu()" aria-expanded="false" aria-controls="mobile-nav-drawer" aria-label="Mở menu điều hướng" class="inline-flex h-9 w-9 items-center justify-center rounded-full bg-surface-container border border-outline-variant text-on-surface hover:bg-surface-container-high transition-colors">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav-drawer" aria-label="Điều hướng di động" class="hidden border-t border-outline-variant bg-surface px-gutter-md py-gutter-md">
+        <div class="flex flex-col gap-2">
+          <a href="../capabilities-quality-mobile/CapabilitiesQualityMobile.html" class="rounded-DEFAULT px-3 py-2 font-label text-label-lg text-on-surface hover:bg-surface-container" data-design-text-token="label-lg">Năng lực</a>
+          <a href="../rice-varieties-mobile/RiceVarietiesMobile.html" class="rounded-DEFAULT px-3 py-2 font-label text-label-lg text-on-surface hover:bg-surface-container" data-design-text-token="label-lg">Giống gạo</a>
+          <a href="../packaging-oem-mobile/PackagingOEMMobile.html" aria-current="page" class="rounded-DEFAULT bg-surface-container px-3 py-2 font-label text-label-lg text-primary" data-design-text-token="label-lg">Đóng gói</a>
+          <a href="../request-sample-mobile/RequestSampleMobile.html" class="rounded-DEFAULT px-3 py-2 font-label text-label-lg text-on-surface hover:bg-surface-container" data-design-text-token="label-lg">Liên hệ</a>
+          <a href="../request-sample-mobile/RequestSampleMobile.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="mt-1 inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-2.5 text-on-primary font-label text-label-lg">
+            <span data-design-text-token="label-lg">Nhận mẫu thử</span>
+          </a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="flex-1 flex flex-col gap-gutter-xl pb-gutter-xl">
+
+      <!-- Editorial Header + Packaging Visual (Full Width Background) -->
+      <section class="relative w-full overflow-hidden min-h-[340px] flex items-center py-gutter-xl">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrDXQH4qAXwjTRB7jJ5DWpVbwqS8RbYP_AbuUxsOjQyLjcgjeG75oc9GKuW7eErUYrzrQUP6H7zey_wKvLod9-dlzqttaqZw7haREynUOGWfcx_CIp_5y-FIrCC5CdIFOphOhNwLKaL8gn0NRNHopkm9Tg_N-2oiqrhZ7QcmtZJ6cf6auLd5tBqp6F4abMVkKyPczYB_bI_mBZWyRWQUVs2tac3VRRfyMw4H3Pl8gJQIdYzlxiNsgwZeZqnAr-HU" alt="Giải pháp bao bì bán lẻ 1kg và bao PP 25kg" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="276e18b5080bdb86===../../images/packaging_retail_oem.jpg">
+        <div class="absolute inset-0 bg-gradient-to-r from-black/70 via-black/50 to-black/20" aria-hidden="true"></div>
+
+        <div class="relative z-10 w-full px-gutter-md flex flex-col gap-gutter-md">
+          <span class="inline-flex w-fit rounded-full bg-accent px-3 py-1 font-label text-label-sm uppercase tracking-wider text-on-accent" data-design-text-token="label-sm">Đóng gói &amp; Gia công OEM</span>
+          <h1 class="font-display text-display-md-mobile text-on-primary text-balance" data-design-text-token="display-md-mobile">
+            Bao bì chuẩn xuất khẩu &amp; Dịch vụ Private Label trọn gói
+          </h1>
+          <p class="font-body text-body-sm text-on-primary text-pretty" data-design-text-token="body-sm">
+            Đáp ứng đầy đủ quy cách từ túi bán lẻ 1kg hút chân không đến bao PP 25kg, bao jumbo 50kg và gia công thương hiệu riêng cho chuỗi siêu thị quốc tế.
+          </p>
+        </div>
+      </section>
+
+      <!-- Container Loading Reference Bento -->
+      <section class="w-full px-gutter-md flex flex-col gap-gutter-lg">
+        <div class="flex flex-col gap-1.5">
+          <span class="font-label text-label-md uppercase tracking-wider text-primary" data-design-text-token="label-md">Định mức xếp container</span>
+          <h2 class="font-headline text-headline-md text-on-surface text-balance" data-design-text-token="headline-md">Tối ưu tải trọng 20ft FCL &amp; 40ft FCL</h2>
+        </div>
+
+        <div class="flex flex-col gap-gutter-md">
+          <article class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-3">
+            <header class="flex items-center justify-between">
+              <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Túi bán lẻ 1kg</span>
+              <span class="rounded-full bg-surface px-3 py-1 font-label text-label-sm text-primary border border-outline-variant" data-design-text-token="label-sm">PA/PE</span>
+            </header>
+            <div class="flex flex-col gap-0.5 tabular-nums">
+              <span class="font-display text-display-md-mobile text-on-surface" data-design-text-token="display-md-mobile">22 MT</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">Đóng thùng carton 10x1kg / container 20ft</span>
+            </div>
+          </article>
+
+          <article class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-3">
+            <header class="flex items-center justify-between">
+              <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Bao PP 25kg</span>
+              <span class="rounded-full bg-surface px-3 py-1 font-label text-label-sm text-primary border border-outline-variant" data-design-text-token="label-sm">BOPP</span>
+            </header>
+            <div class="flex flex-col gap-0.5 tabular-nums">
+              <span class="font-display text-display-md-mobile text-on-surface" data-design-text-token="display-md-mobile">25 MT</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">1.000 bao / container 20ft chuẩn xếp tay</span>
+            </div>
+          </article>
+
+          <article class="rounded-lg bg-surface-container p-gutter-lg border border-outline-variant flex flex-col gap-3">
+            <header class="flex items-center justify-between">
+              <span class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Bao Jumbo 50kg</span>
+              <span class="rounded-full bg-surface px-3 py-1 font-label text-label-sm text-primary border border-outline-variant" data-design-text-token="label-sm">PP Woven</span>
+            </header>
+            <div class="flex flex-col gap-0.5 tabular-nums">
+              <span class="font-display text-display-md-mobile text-on-surface" data-design-text-token="display-md-mobile">26 MT</span>
+              <span class="font-body text-body-sm text-on-surface-variant" data-design-text-token="body-sm">520 bao / container 20ft hoặc 27 MT / 40ft</span>
+            </div>
+          </article>
+
+          <article class="rounded-lg bg-primary p-gutter-lg text-on-primary flex flex-col gap-3">
+            <header class="flex items-center justify-between">
+              <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">Private Label OEM</span>
+              <span class="rounded-full bg-accent px-3 py-1 font-label text-label-sm text-on-accent" data-design-text-token="label-sm">Custom</span>
+            </header>
+            <div class="flex flex-col gap-0.5">
+              <span class="font-display text-display-md-mobile text-on-primary" data-design-text-token="display-md-mobile">14 ngày</span>
+              <span class="font-body text-body-sm text-on-primary/90" data-design-text-token="body-sm">Thời gian hoàn thiện in ấn &amp; đóng gói lô đầu</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Mobile Footer (Shell Parity) -->
+    <footer class="bg-primary text-on-primary pt-gutter-xl pb-gutter-lg">
+      <div class="w-full px-gutter-md flex flex-col gap-gutter-xl">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-2.5">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-DEFAULT bg-accent text-on-accent">
+              <span class="material-symbols-outlined text-[20px]" aria-hidden="true">grass</span>
+            </span>
+            <span class="font-headline text-headline-sm text-on-primary" data-design-text-token="headline-sm">MEKONG GRAIN</span>
+          </div>
+          <p class="font-body text-body-sm text-on-primary/90 text-pretty" data-design-text-token="body-sm">
+            Đối tác xuất khẩu lúa gạo chiến lược từ Đồng bằng sông Cửu Long, cam kết chất lượng đồng nhất và giao hàng đúng lịch tàu.
+          </p>
+        </div>
+
+        <div class="rounded-lg bg-surface p-gutter-lg text-on-surface flex flex-col gap-gutter-md">
+          <div class="flex flex-col gap-1.5">
+            <h3 class="font-headline text-headline-sm text-on-surface" data-design-text-token="headline-sm">Tư vấn gia công thương hiệu riêng</h3>
+            <p class="font-body text-body-sm text-on-surface-variant text-pretty" data-design-text-token="body-sm">
+              Gửi quy cách bao bì mong muốn để nhận mockup thiết kế và báo giá OEM chi tiết trong 24 giờ.
+            </p>
+          </div>
+          <a href="../request-sample-mobile/RequestSampleMobile.html" class="w-full inline-flex items-center justify-center gap-2 rounded-full bg-primary px-5 py-3 text-on-primary font-label text-label-lg hover:bg-primary-hover transition-colors">
+            <span data-design-text-token="label-lg">Yêu cầu báo giá OEM</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="flex flex-col gap-gutter-lg border-t border-on-primary/20 pt-gutter-lg">
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm uppercase tracking-wider text-accent" data-design-text-token="label-sm">Văn phòng đại diện</span>
+            <div class="flex flex-col gap-1.5 font-body text-body-sm text-on-primary/90">
+              <p data-design-text-token="body-sm"><strong class="font-semibold text-on-primary">TP. Hồ Chí Minh:</strong> Tầng 14, Saigon Centre, Quận 1</p>
+              <p data-design-text-token="body-sm"><strong class="font-semibold text-on-primary">Cần Thơ:</strong> KCN Trà Nóc II, Quận Ô Môn</p>
+              <p data-design-text-token="body-sm"><strong class="font-semibold text-on-primary">Rotterdam (EU):</strong> Blaak 520, 3011 TA Rotterdam</p>
+            </div>
+          </div>
+
+          <div class="flex flex-col gap-2">
+            <span class="font-label text-label-sm uppercase tracking-wider text-accent" data-design-text-token="label-sm">Khoảng cách đến cảng biển</span>
+            <div class="flex flex-col gap-1.5 font-body text-body-sm text-on-primary/90 tabular-nums">
+              <div class="flex items-center justify-between gap-2 border-b border-on-primary/15 pb-1">
+                <span data-design-text-token="body-sm">Cảng Cát Lái (HCMC)</span>
+                <span class="font-label text-label-md text-accent" data-design-text-token="label-md">18 km</span>
+              </div>
+              <div class="flex items-center justify-between gap-2 border-b border-on-primary/15 pb-1">
+                <span data-design-text-token="body-sm">Cảng Cái Mép – Thị Vải</span>
+                <span class="font-label text-label-md text-accent" data-design-text-token="label-md">52 km</span>
+              </div>
+              <div class="flex items-center justify-between gap-2">
+                <span data-design-text-token="body-sm">Cảng Cái Cui (Cần Thơ)</span>
+                <span class="font-label text-label-md text-accent" data-design-text-token="label-md">8 km</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pt-gutter-md border-t border-on-primary/20 flex flex-col gap-1 font-body text-label-sm text-on-primary/80">
+          <span data-design-text-token="label-sm">© 2026 Mekong Grain Export Co., Ltd. All rights reserved.</span>
+          <span data-design-text-token="label-sm">ISO 22000:2018 • HACCP • VietGAP Certified</span>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+  <script>
+    function toggleMobileMenu() {
+      var drawer = document.getElementById('mobile-nav-drawer');
+      var btn = document.getElementById('mobile-menu-btn');
+      if (!drawer || !btn) return;
+      var isHidden = drawer.classList.contains('hidden');
+      if (isHidden) {
+        drawer.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+      } else {
+        drawer.classList.add('hidden');
+        btn.setAttribute('aria-expanded', 'false');
+      }
+    }
+  </script>
+
+
+</body></html>
